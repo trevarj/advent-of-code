@@ -1,20 +1,20 @@
 from aoc import read_input, int_parser
 from collections import Counter
-from functools import reduce
+from math import prod
 
-counts = Counter(read_input(mapper=int))
+counts = Counter(read_input(mapper=int)).most_common()
 
 
 def solve(freq):
-    return reduce(lambda x, y: x * y, [x[0] for x in freq])
+    return prod([x for x, _ in freq])
 
 
 def solve1():
-    return solve(counts.most_common(3))
+    return solve(counts[:3])
 
 
 def solve2():
-    return solve(counts.most_common()[-3:])
+    return solve(counts[-3:])
 
 
 print(solve1())
