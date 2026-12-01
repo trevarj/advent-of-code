@@ -29,8 +29,6 @@ Trying to go for a comfortable run, without having to implement a lot of stuff.
 
 ## 2026: Python 🐍
 
-Well, here we are, I guess.
-
 ### Possible Future Languages to Try
   - [Factor](https://factorcode.org/)
 
